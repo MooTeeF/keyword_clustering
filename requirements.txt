@@ -1,0 +1,11 @@
+pandas
+numpy
+openai
+nltk
+tqdm
+scikit-learn
+networkx
+python-louvain
+umap-learn
+matplotlib
+tenacity
